@@ -1,4 +1,4 @@
-# DevConnect (Group B)
+# DevConnect (Group A)
 
 REST API for developer profiles and projects. Spring Boot, Spring Data JPA, PostgreSQL.
 
